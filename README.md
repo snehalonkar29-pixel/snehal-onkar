@@ -1,97 +1,119 @@
+👩‍💻 About Me
 
-👩‍💻 1. About Me
-🎓 Pursuing B.E. in Electronics and Telecommunication Engineering at KIT's College of Engineering.
-💡 Interested in Embedded Systems, IoT, Arduino, and Digital Electronics.
-🔧 Hands-on experience with Arduino, sensors, GSM, GPS, and embedded hardware.
-🌱 Currently improving my programming and embedded development skills.
-🚀 Passionate about learning, experimenting, and building innovative projects.
-🤝 Open to internships, collaborations, and learning opportunities.
+🎓 Electronics & Telecommunication Engineering student at KIT's College of Engineering.
+🔧 Hands-on experience with Arduino Uno, Embedded C/C++ and hardware interfacing.
+💻 Interested in Embedded Systems, IoT, Digital Electronics and Hardware Development.
+⚡ Experience in sensor interfacing, GSM and GPS modules.
+🛠️ Interested in circuit design, debugging and microcontroller-based applications.
+🚀 Passionate about developing innovative embedded solutions and learning new technologies.
 
-🛠️ 2. Tech Stack
-Programming Languages
+🛠️ Tech Stack
+
+💻 Programming Languages
 
 C Programming
 Embedded C
 
-Embedded Systems & Hardware
+🔌 Microcontrollers and Board
 
-Arduino 
-Embedded Systems 
-Sensors 
-GPS 
-GSM
-
-Microcontrollers and Boards
-8051
-Arduino
-GSM
+Ardiuno
 PIC16F877A
+8051
 ARM7
+GSM 
 
-Tools & Technologies
+⚙️ Embedded Systems
+Sensor Interfacing
+Hardware Interfacing
+Digital Logic Design
+Circuit Debugging
+Embedded System Development
+IoT Fundamentals
 
-MATLAB 
-Simulink 
-KiCad
+🖥️ Tools & Software
+
 Arduino IDE
+MATLAB
+Simulink
 Proteus
-VS Code 
-Keil uVesion4
+Keil uVision4
+VS code
 
-🚀 3. Featured Projects
+🚀 Featured Projects
 
-1.  Temperature and Humidity Sensor Monitoring System
-Developed using Arduino Uno and DHT11 sensor.
-Monitors real-time temperature and humidity.
+1. 🌡️ Temperature and Humidity Monitoring System
+Developed an environmental monitoring system using Arduino Uno.
+Integrated DHT11 sensor to measure temperature and humidity.
+Implemented real-time sensor data acquisition.
 Programmed using Embedded C/C++.
-Implemented sensor data acquisition and processing.
 
-2.  Digital Alarm Clock
-Designed using digital logic ICs, including IC 7406, IC 7411, and IC 7411.
+2. ⏰ Digital Alarm Clock
+Designed and developed a digital alarm clock using digital logic ICs.
 Implemented clock counting and 7-segment display interfacing.
 Applied digital circuit design and debugging techniques.
+Worked on hardware interfacing and troubleshooting.
 
-3. Women Safety Device
-Integrated GPS and GSM modules using an embedded system.
-Enables location tracking and emergency SMS alerts.
-Includes a push-button mechanism for emergency activation.
+3. 🛡️ Women Safety Device
+Developed an embedded safety system using GPS and GSM modules.
+Implemented location tracking functionality.
+Integrated emergency SMS alert functionality.
+Added push-button emergency activation.
 
-4. Gas Leakage Detection Using GSM
+4. 🔥 Gas Leakage Detection Using GSM
 Developed an Arduino-based gas leakage detection system.
-Used an MQ-2 gas sensor to detect gas leakage.
-Integrated GSM to automatically send SMS alerts when gas concentration exceeds a threshold.
+Integrated MQ-2 gas sensor for gas detection.
+Programmed the system to detect gas concentration thresholds.
+Integrated GSM module to send automatic SMS alerts.
 
-💼 4. Experience
-Embedded Systems Trainee | AV Electronics
+💼 Experience
 
-📅 June 2023 – July 2023 | Kolhapur
-
-Completed a 6-week internship training program in Embedded Systems.
+Role	Organization	Duration
+Embedded Systems Trainee	AV Electronics, Kolhapur	June 2023 – July 2023
+Internship Experience
+Completed a 6-week Embedded Systems internship training program.
 Gained practical exposure to embedded system concepts.
-Learned hardware-oriented development and basic embedded technologies.
+Learned hardware-oriented development.
+Improved understanding of embedded technologies.
 
-📊 5. GitHub Stats
+📊 GitHub Stats
 
-Snehal's GitHub Stats
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
 
-Top Languages
+📈 Contribution Graph
 
-📈 6. Contribution Graph
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
 
-!GitHub Activity Graph
+🏆 Highlights
 
-🏆 7. Highlights
-
-💻 Completed Embedded Systems Internship Training.
-🔌 Developed multiple Arduino and Embedded Systems projects.
-📡 Hands-on experience with GPS, GSM, and sensor interfacing.
+🔧 Completed Embedded Systems Internship at AV Electronics.
+💻 Developed multiple Arduino-based embedded projects.
+📡 Practical exposure to GPS, GSM and sensor interfacing.
 📜 MATLAB Simulink and Fundamentals Certification.
 🚀 Developing a Industrial Precision Low Flow Rate Pump System.
 
-🤝 8. Let's Connect!
+🤝 Let's Connect
 
-📧 Email: snehalonkar29@gmail.com
+<p align="center">
+<a href="mailto:snehalonkar29@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://linkedin.com/in/snehal-onkar-3763103">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
 
-💼 LinkedIn: Connect with me
+<p align="center">
+✨ Building Skills | Exploring Technology | Creating Solutions ✨
+</p>
 
-🐙 GitHub: Explore my repositories
+<p align="center">
+⭐ Thanks for visiting my profile!
+</p>
